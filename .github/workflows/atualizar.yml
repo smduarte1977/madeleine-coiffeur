@@ -19,7 +19,7 @@ jobs:
       - run: pip install pillow
       - run: python scripts/atualizar.py
         env:
-          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
       - name: Salvar os dados novos
         run: |
           git config user.name "atualizacao-automatica"

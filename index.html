@@ -587,7 +587,7 @@
   dash.calc('updated', {
     inputs: ['profile'],
     title: 'Última atualização dos dados',
-    description: 'Data e hora (Brasília) em que o Windsor.ai buscou os dados no Instagram, e o último dia fechado, que é o dia anterior.',
+    description: 'Data e hora (Brasília) em que os dados foram buscados na API da Meta, e o último dia fechado, que é o dia anterior.',
     fn: (profile) => {
       const raw = profile.length ? String(profile[0].data_fetched_at || '') : '';
       if (!raw) return [];
